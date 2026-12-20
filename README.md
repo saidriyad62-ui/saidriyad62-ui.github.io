@@ -385,8 +385,8 @@ footer span {
     <p>Administrative Officer</p>
 
     <p>Email:
-      <a href="mailto:your-email@example.com">
-        your-email@example.com
+      <a href="saidriya@gmail.com">
+        your-albiruniriyad62@gmai.com
       </a>
     </p>
 
