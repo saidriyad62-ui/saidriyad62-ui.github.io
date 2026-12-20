@@ -412,3 +412,18 @@ footer span {
 
 </body>
 </html>
+
+.profile-photo {
+  width: 160px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid #d5ad55;
+  margin: 20px auto;
+  display: block;
+}
+<div class="welcome">WELCOME TO MY PERSONAL WEBSITE</div>
+
+<img src="profile.jpg"
+     alt="Md. Saidul Islam"
+     class="profile-photo">
